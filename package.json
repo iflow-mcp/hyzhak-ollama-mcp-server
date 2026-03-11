@@ -1,5 +1,5 @@
 {
-  "name": "ollama-mcp-server",
+  "name": "@iflow-mcp/hyzhak-ollama-mcp-server",
   "version": "1.1.0",
   "description": "Modern MCP server for Ollama – rebooted and actively maintained.",
   "license": "MIT",
@@ -7,7 +7,7 @@
   "keywords": ["ollama", "mcp", "ai", "chatbot"],
   "type": "module",
   "bin": {
-    "ollama-mcp-server": "./build/index.js"
+    "iflow-mcp-hyzhak-ollama-mcp-server": "./build/index.js"
   },
   "files": [
     "build"
